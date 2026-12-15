@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--lime:#C6FF3D;--lime2:#A8E62A;--bg:#0B0C0F;--card:#15171C;--line:#262A32;--mut:#9AA1AC;--txt:#F3F4F6}
+:root{--lime:#FF6A1A;--lime2:#E85A0C;--bg:#0B0C0F;--card:#15171C;--line:#262A32;--mut:#9AA1AC;--txt:#F3F4F6}
 *{box-sizing:border-box}
 html,body{overflow-x:hidden}
 html{scroll-behavior:smooth}
@@ -34,7 +34,7 @@ header.scrolled{top:0;background:rgba(11,12,15,.9);backdrop-filter:blur(10px);bo
 .links a{text-decoration:none;color:#D1D5DB;transition:color .2s}.links a:hover{color:var(--lime)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:15px 26px;border-radius:12px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-family:inherit;font-size:16px;transition:transform .2s,box-shadow .2s,background .2s}
 .btn:hover{transform:translateY(-2px)}
-.btn-l{background:var(--lime);color:var(--bg);box-shadow:0 10px 30px rgba(198,255,61,.25)}.btn-l:hover{background:var(--lime2)}
+.btn-l{background:var(--lime);color:var(--bg);box-shadow:0 10px 30px rgba(255,106,26,.25)}.btn-l:hover{background:var(--lime2)}
 .btn-o{border:2px solid rgba(255,255,255,.7);color:#fff}.btn-o:hover{border-color:var(--lime);color:var(--lime)}
 
 /* hero */
@@ -80,7 +80,7 @@ section{padding:96px 0}
 .plans{display:grid;gap:20px;grid-template-columns:repeat(3,1fr);align-items:stretch}
 .plan{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:34px;display:flex;flex-direction:column;gap:16px;transition:transform .25s,border-color .25s}
 .plan:hover{transform:translateY(-6px);border-color:#3A3F49}
-.plan.hot{background:linear-gradient(160deg,#1C2210,#15171C 60%);border:2px solid var(--lime);position:relative;transform:scale(1.03)}
+.plan.hot{background:linear-gradient(160deg,#2A1508,#15171C 60%);border:2px solid var(--lime);position:relative;transform:scale(1.03)}
 .plan.hot:hover{transform:scale(1.03) translateY(-6px)}
 .plan.hot:before{content:"Más elegido";position:absolute;top:-14px;left:28px;background:var(--lime);color:var(--bg);font-weight:800;font-size:12px;padding:6px 14px;border-radius:999px;text-transform:uppercase;letter-spacing:.06em}
 .plan h3{margin:0;font-size:28px}
@@ -89,6 +89,12 @@ section{padding:96px 0}
 .big small{font-family:Inter,sans-serif;font-size:15px;color:var(--mut);text-transform:none;font-weight:500}
 .plan ul{margin:0;padding:0;list-style:none;display:grid;gap:12px;color:#D1D5DB}
 .plan li{display:flex;gap:10px}.plan li:before{content:"✓";color:var(--lime);font-weight:800}
+.plan li.no{color:#6B7280;text-decoration:line-through}.plan li.no:before{content:"✗";color:#6B7280}
+.plan .old{color:var(--mut);font-size:14px;margin-bottom:-10px}.plan .old b{color:var(--lime)}
+.extras{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}.extras div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px}.extras b{display:block;margin-bottom:2px}.extras span{color:var(--mut);font-size:14px}
+.topbar{background:#000;color:var(--mut);font-size:13px;border-bottom:1px solid var(--line)}.topbar .wrap{display:flex;gap:22px;justify-content:center;flex-wrap:wrap;padding:8px 22px}.topbar a{color:var(--lime);text-decoration:none;font-weight:700}
+.cupos{display:inline-flex;align-items:center;gap:10px;background:rgba(255,106,26,.12);border:1px solid rgba(255,106,26,.4);color:var(--txt);border-radius:999px;padding:8px 16px;font-size:14px;margin:4px 0 16px}.cupos i{width:9px;height:9px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 4px rgba(255,106,26,.25)}
+@media(max-width:860px){.extras{grid-template-columns:1fr}.topbar span:nth-child(2){display:none}}
 .plan .btn{margin-top:auto}
 
 /* horario */
@@ -97,7 +103,7 @@ table{width:100%;border-collapse:collapse;background:var(--card);font-size:15px;
 th,td{padding:16px 18px;text-align:left;border-bottom:1px solid var(--line)}
 th{background:#1B1E24;color:var(--lime);font-family:Oswald,sans-serif;text-transform:uppercase;letter-spacing:.06em;font-weight:500}
 td .c{display:inline-block;padding:6px 12px;border-radius:999px;font-weight:600;font-size:13px}
-.fn{background:rgba(198,255,61,.12);color:var(--lime)}.sp{background:rgba(96,165,250,.14);color:#93C5FD}.bl{background:rgba(244,114,182,.14);color:#F9A8D4}
+.fn{background:rgba(255,106,26,.12);color:var(--lime)}.sp{background:rgba(96,165,250,.14);color:#93C5FD}.bl{background:rgba(244,114,182,.14);color:#F9A8D4}
 
 /* por qué */
 .why{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
@@ -108,14 +114,14 @@ td .c{display:inline-block;padding:6px 12px;border-radius:999px;font-weight:600;
 .feat{display:grid;gap:18px}
 .f{display:flex;gap:16px;padding:20px;border:1px solid var(--line);border-radius:18px;background:var(--card);transition:border-color .2s}
 .f:hover{border-color:var(--lime)}
-.f .ic{flex:none;width:50px;height:50px;border-radius:14px;background:rgba(198,255,61,.12);display:flex;align-items:center;justify-content:center;font-size:24px}
+.f .ic{flex:none;width:50px;height:50px;border-radius:14px;background:rgba(255,106,26,.12);display:flex;align-items:center;justify-content:center;font-size:24px}
 .f h3{margin:0 0 4px;font-size:21px}.f p{margin:0;color:var(--mut);line-height:1.5;font-size:15px}
 
 /* coaches */
 .coaches{display:grid;gap:20px;grid-template-columns:repeat(3,1fr)}
 .coach{background:var(--card);border-radius:22px;padding:30px;text-align:center;border:1px solid var(--line);transition:transform .25s}
 .coach:hover{transform:translateY(-6px)}
-.av{width:100px;height:100px;border-radius:50%;margin:0 auto 16px;display:flex;align-items:center;justify-content:center;font-family:Oswald,sans-serif;font-size:36px;font-weight:700;color:var(--bg);box-shadow:0 0 0 6px rgba(198,255,61,.12)}
+.av{width:100px;height:100px;border-radius:50%;margin:0 auto 16px;display:flex;align-items:center;justify-content:center;font-family:Oswald,sans-serif;font-size:36px;font-weight:700;color:var(--bg);box-shadow:0 0 0 6px rgba(255,106,26,.12)}
 .coach h3{margin:0 0 4px;font-size:24px}.coach p{margin:0;color:var(--mut);font-size:15px}
 
 /* opiniones */
@@ -146,16 +152,16 @@ form{background:var(--card);border:1px solid var(--line);border-radius:26px;padd
 form h3{margin:0;font-size:26px}
 label{font-weight:600;font-size:14px;display:grid;gap:6px;color:#C9CDD4}
 input,select{font:inherit;font-size:16px;padding:13px 14px;border:1.5px solid #2F343D;border-radius:12px;background:var(--bg);color:var(--txt);transition:border-color .2s,box-shadow .2s}
-input:focus,select:focus{outline:none;border-color:var(--lime);box-shadow:0 0 0 4px rgba(198,255,61,.12)}
+input:focus,select:focus{outline:none;border-color:var(--lime);box-shadow:0 0 0 4px rgba(255,106,26,.12)}
 .row{display:grid;gap:14px;grid-template-columns:1fr 1fr}
 .goals{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .goals input{display:none}
 .goals label{display:flex;flex-direction:row;align-items:center;gap:10px;padding:14px;border:1.5px solid #2F343D;border-radius:14px;cursor:pointer;font-size:15px;color:#E5E7EB;transition:all .2s}
-.goals input:checked+label{border-color:var(--lime);background:rgba(198,255,61,.1);color:var(--lime)}
+.goals input:checked+label{border-color:var(--lime);background:rgba(255,106,26,.1);color:var(--lime)}
 .note{font-size:13px;color:#8A919C;margin:0;text-align:center}
 .info{display:grid;gap:14px}
 .info div{display:flex;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px;line-height:1.5;color:#C9CDD4}
-.info .ic{flex:none;width:42px;height:42px;border-radius:12px;background:rgba(198,255,61,.12);display:flex;align-items:center;justify-content:center;font-size:20px}
+.info .ic{flex:none;width:42px;height:42px;border-radius:12px;background:rgba(255,106,26,.12);display:flex;align-items:center;justify-content:center;font-size:20px}
 .info b{display:block;color:#fff}
 .map{width:100%;height:300px;border:0;border-radius:22px;margin-top:22px;filter:grayscale(.7) invert(.92) hue-rotate(180deg)}
 
@@ -196,6 +202,7 @@ section{padding:68px 0}
 
 <div class="demo-bar">Esta es una <b>página de demostración</b> con un negocio inventado. ¿Quieres una así para tu gimnasio? <a href="https://denis-tumbay-web.vercel.app">Habla con Denis Tumbay</a></div>
 
+<div class="topbar"><div class="wrap"><span>📍 Av. Ejemplo 456, Huánuco</span><span>🕕 Lun–Sáb 6 a. m.–10 p. m.</span><a href="#unete">📲 WhatsApp 999 999 999</a></div></div>
 <header id="hd">
 <div class="wrap nav">
 <a class="logo" href="#"><i>T</i>Titán Gym</a>
@@ -245,10 +252,11 @@ section{padding:68px 0}
 <h2 class="h2 rv d1">Elige tu plan</h2>
 <p class="sub rv d2">Sin matrícula escondida. Paga con efectivo, Yape o Plin.</p>
 <div class="plans">
-<div class="plan rv"><h3>Mensual</h3><p class="desc">Para empezar a entrenar ya.</p><div class="big">S/ 80<small> /mes</small></div><ul><li>Acceso libre de lunes a domingo</li><li>Zona de pesas y cardio</li><li>Rutina inicial con tu coach</li></ul><a class="btn btn-o" href="#unete">Elegir mensual</a></div>
-<div class="plan hot rv d1"><h3>Trimestral</h3><p class="desc">El favorito para ver resultados.</p><div class="big">S/ 210<small> /3 meses</small></div><ul><li>Todo lo del plan mensual</li><li>Clases grupales ilimitadas</li><li>Evaluación física cada mes</li><li>Ahorras S/ 30</li></ul><a class="btn btn-l" href="#unete">Elegir trimestral</a></div>
-<div class="plan rv d2"><h3>Estudiante</h3><p class="desc">Con carné universitario o escolar.</p><div class="big">S/ 65<small> /mes</small></div><ul><li>Zona de pesas y cardio</li><li>Horario de 6 a. m. a 4 p. m.</li><li>Rutina inicial</li></ul><a class="btn btn-o" href="#unete">Elegir estudiante</a></div>
+<div class="plan rv"><h3>Mensual</h3><p class="desc">Para empezar a entrenar ya.</p><div class="big">S/ 80<small> /mes</small></div><ul><li>Acceso libre de lunes a domingo</li><li>Zona de pesas y cardio</li><li>Rutina inicial con tu coach</li><li class="no">Clases grupales</li><li class="no">Evaluación física mensual</li></ul><a class="btn btn-o" href="#unete">Elegir mensual</a></div>
+<div class="plan hot rv d1"><h3>Trimestral</h3><p class="desc">El favorito para ver resultados.</p><div class="old">Antes <s>S/ 240</s> · <b>ahorras S/ 30</b></div><div class="big">S/ 210<small> /3 meses</small></div><ul><li>Todo lo del plan mensual</li><li>Clases grupales ilimitadas</li><li>Evaluación física cada mes</li><li>Congela tu plan hasta 7 días</li></ul><a class="btn btn-l" href="#unete">Elegir trimestral</a></div>
+<div class="plan rv d2"><h3>Estudiante</h3><p class="desc">Con carné universitario o escolar.</p><div class="big">S/ 65<small> /mes</small></div><ul><li>Zona de pesas y cardio</li><li>Horario de 6 a. m. a 4 p. m.</li><li>Rutina inicial</li><li class="no">Horario nocturno</li><li class="no">Clases grupales</li></ul><a class="btn btn-o" href="#unete">Elegir estudiante</a></div>
 </div>
+<div class="extras rv"><div><b>🎟️ Pase diario S/ 10</b><span>Ven a probar un día sin compromiso.</span></div><div><b>✈️ ¿Viajas?</b><span>Congela tu plan y no pierdes tus días.</span></div><div><b>💳 Paga en 2 partes</b><span>Divide el pago de tu mes sin recargo.</span></div></div>
 </div>
 </section>
 
@@ -291,7 +299,7 @@ section{padding:68px 0}
 <p class="sub rv d2">Te enseñan a entrenar bien y sin lesiones.</p>
 <div class="coaches">
 <div class="coach rv"><div class="av" style="background:var(--lime)"><img loading="lazy" src="https://images.unsplash.com/photo-1758875568932-0eefd3e60090?w=320&h=320&fit=crop&crop=faces&q=70" alt=""></div><h3>Jorge Mendoza</h3><p>Fuerza y musculación</p></div>
-<div class="coach rv d1"><div class="av" style="background:#A8E62A"><img loading="lazy" src="https://images.unsplash.com/photo-1589860518300-9eac95f784d9?w=320&h=320&fit=crop&crop=faces&q=70" alt=""></div><h3>Andrea Ríos</h3><p>Funcional y baile</p></div>
+<div class="coach rv d1"><div class="av" style="background:#E85A0C"><img loading="lazy" src="https://images.unsplash.com/photo-1589860518300-9eac95f784d9?w=320&h=320&fit=crop&crop=faces&q=70" alt=""></div><h3>Andrea Ríos</h3><p>Funcional y baile</p></div>
 <div class="coach rv d2"><div class="av" style="background:#E5E7EB"><img loading="lazy" src="https://images.unsplash.com/photo-1704223523169-52feeed90365?w=320&h=320&fit=crop&crop=faces&q=70" alt=""></div><h3>Kevin Vargas</h3><p>Spinning y cardio</p></div>
 </div>
 </div>
@@ -327,6 +335,7 @@ section{padding:68px 0}
 <div>
 <span class="kicker rv">Únete</span>
 <h2 class="h2 rv d1">Reserva tu clase gratis</h2>
+<div class="cupos rv d1"><i></i>Quedan <b>6 cupos</b> de clase gratis esta semana</div>
 <p class="sub rv d2" style="margin-bottom:28px">Llena tus datos y se abrirá WhatsApp con tu mensaje listo. Te confirmamos el horario en minutos.</p>
 <div class="info rv d3">
 <div><span class="ic">📍</span><span><b>Dirección</b>Av. Ejemplo 456, Huánuco (dirección de muestra)</span></div>
@@ -366,7 +375,7 @@ section{padding:68px 0}
 <div><h4>Horario</h4>Lun–Sáb: 6 a. m. – 10 p. m.<br>Dom: 8 a. m. – 1 p. m.</div>
 <div><h4>Contacto</h4>Av. Ejemplo 456, Huánuco<br>WhatsApp 999 999 999</div>
 </div>
-<div class="credit">Página de demostración con un negocio inventado. Fotos: Unsplash. Diseñada por <a href="https://denis-tumbay-web.vercel.app">Denis Tumbay</a> · Páginas web para negocios de Huánuco</div>
+<div class="credit"><a href="#unete">📕 Libro de reclamaciones</a> · Página de demostración con un negocio inventado. Fotos: Unsplash. Diseñada por <a href="https://denis-tumbay-web.vercel.app">Denis Tumbay</a> · Páginas web para negocios de Huánuco</div>
 </div>
 </footer>
 
