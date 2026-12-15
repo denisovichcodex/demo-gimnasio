@@ -399,5 +399,8 @@ var msg='Hola Titán Gym 💪, quiero reservar mi clase gratis.%0A'+
 window.open('https://wa.me/51900202072?text='+msg,'_blank');
 });
 </script>
+<script>
+if(/[?&]static/.test(location.search)){addEventListener('load',function(){document.querySelectorAll('.rv').forEach(function(e){e.classList.add('in')});document.querySelectorAll('.cnt').forEach(function(e){var v=+e.dataset.to;e.textContent=(e.dataset.pre||'')+v.toLocaleString('es-PE')+(e.dataset.suf||'')})});document.querySelectorAll('img[loading=lazy]').forEach(function(i){i.loading='eager'})}
+</script>
 </body>
 </html>
