@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Titán Gym — Huánuco (demo)</title>
+<meta name="description" content="Página de demostración de un gimnasio en Huánuco, hecha por Denis Tumbay.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;background:#0E0F12;color:#F3F4F6}
+a{color:inherit}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+h1,h2,h3,.logo,.big{font-family:Oswald,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em}
+.demo-bar{background:#C6FF3D;color:#0E0F12;font-size:14px;text-align:center;padding:8px 16px}
+.demo-bar a{font-weight:700}
+header{position:sticky;top:0;z-index:20;background:rgba(14,15,18,.92);backdrop-filter:blur(6px);border-bottom:1px solid #22252C}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.logo{font-size:26px;font-weight:700;text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{display:inline-block;width:34px;height:34px;border-radius:8px;background:#C6FF3D;color:#0E0F12;font-style:normal;text-align:center;line-height:34px;font-size:20px}
+.links{display:flex;gap:24px;font-weight:600;font-size:15px;color:#C9CDD4}
+.links a{text-decoration:none}.links a:hover{color:#C6FF3D}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:10px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-family:inherit;font-size:16px}
+.btn-l{background:#C6FF3D;color:#0E0F12}.btn-l:hover{background:#B2EA2A}
+.btn-o{border:2px solid #F3F4F6;color:#F3F4F6}
+.hero{position:relative;overflow:hidden;padding:80px 0 90px}
+.hero:before{content:"";position:absolute;right:-180px;top:-120px;width:620px;height:620px;border-radius:50%;background:radial-gradient(circle,#C6FF3D33,transparent 65%)}
+.hero .wrap{position:relative;display:flex;flex-wrap:wrap;gap:40px;align-items:center}
+.hero-t{flex:1 1 520px}
+.tag{display:inline-block;border:1px solid #C6FF3D;color:#C6FF3D;font-weight:700;font-size:13px;padding:6px 14px;border-radius:999px;margin-bottom:18px;letter-spacing:.05em;text-transform:uppercase}
+h1{font-size:72px;line-height:.98;margin:0 0 20px}
+h1 span{color:#C6FF3D}
+.lead{font-size:19px;line-height:1.6;color:#B4BAC4;margin:0 0 30px;max-width:540px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero-art{flex:1 1 320px;max-width:420px;margin:0 auto}
+.strip{background:#C6FF3D;color:#0E0F12}
+.strip .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:18px;padding:26px 22px;text-align:center}
+.strip b{display:block;font-family:Oswald,sans-serif;font-size:34px}
+.strip span{font-weight:600;font-size:14px}
+section{padding:80px 0}
+.alt{background:#15171C}
+.h2{font-size:44px;margin:0 0 10px}
+.sub{color:#9AA1AC;font-size:17px;margin:0 0 42px;max-width:620px}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{background:#1A1D23;border:1px solid #262A32;border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:10px}
+.card .ico{font-size:30px}
+.card h3{margin:0;font-size:24px}
+.card p{margin:0;color:#A7AEB8;line-height:1.55;font-size:15px}
+.plans{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));align-items:stretch}
+.plan{background:#1A1D23;border:1px solid #262A32;border-radius:20px;padding:30px;display:flex;flex-direction:column;gap:14px}
+.plan.hot{border:2px solid #C6FF3D;position:relative}
+.plan.hot:after{content:"Más elegido";position:absolute;top:-13px;left:24px;background:#C6FF3D;color:#0E0F12;font-weight:800;font-size:12px;padding:5px 12px;border-radius:999px;text-transform:uppercase}
+.plan h3{margin:0;font-size:26px}
+.big{font-size:48px;font-weight:700}
+.big small{font-family:Inter,sans-serif;font-size:15px;color:#9AA1AC;text-transform:none;font-weight:500}
+.plan ul{margin:0;padding:0;list-style:none;display:grid;gap:10px;color:#C9CDD4}
+.plan li:before{content:"✓ ";color:#C6FF3D;font-weight:800}
+.plan .btn{margin-top:auto}
+table{width:100%;border-collapse:collapse;background:#1A1D23;border-radius:16px;overflow:hidden;font-size:15px}
+th,td{padding:14px 16px;text-align:left;border-bottom:1px solid #262A32}
+th{background:#22262E;color:#C6FF3D;font-family:Oswald,sans-serif;text-transform:uppercase;letter-spacing:.03em;font-weight:500}
+.tscroll{overflow-x:auto;border-radius:16px}
+.coaches{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.coach{background:#1A1D23;border-radius:18px;padding:26px;text-align:center;border:1px solid #262A32}
+.av{width:92px;height:92px;border-radius:50%;margin:0 auto 14px;display:flex;align-items:center;justify-content:center;font-family:Oswald,sans-serif;font-size:32px;font-weight:700;color:#0E0F12}
+.coach h3{margin:0 0 4px;font-size:22px}.coach p{margin:0;color:#9AA1AC;font-size:15px}
+.promo{background:linear-gradient(120deg,#C6FF3D,#8BE03A);color:#0E0F12;border-radius:24px;padding:44px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+.promo h2{margin:0 0 8px;font-size:40px}
+.promo p{margin:0;font-size:18px;font-weight:500}
+.promo .btn{background:#0E0F12;color:#C6FF3D}
+.join{display:flex;flex-wrap:wrap;gap:40px}
+.join-l{flex:1 1 340px}
+form{flex:1 1 420px;background:#1A1D23;border:1px solid #262A32;border-radius:22px;padding:28px;display:grid;gap:14px}
+label{font-weight:600;font-size:14px;display:grid;gap:6px;color:#C9CDD4}
+input,select{font:inherit;font-size:16px;padding:12px 14px;border:1.5px solid #2F343D;border-radius:10px;background:#0E0F12;color:#F3F4F6}
+input:focus,select:focus{outline:none;border-color:#C6FF3D}
+.row{display:grid;gap:14px;grid-template-columns:1fr 1fr}
+.note{font-size:13px;color:#8A919C;margin:0}
+.info{display:grid;gap:16px;margin-top:24px;color:#C9CDD4}
+.info b{display:block;color:#F3F4F6}
+.info div{display:flex;gap:12px;line-height:1.5}
+.map{width:100%;height:280px;border:0;border-radius:18px;margin-top:26px;filter:grayscale(.6) invert(.9) hue-rotate(180deg)}
+footer{border-top:1px solid #22252C;padding:40px 0 26px;color:#9AA1AC;font-size:15px}
+footer .cols{display:flex;flex-wrap:wrap;gap:30px;justify-content:space-between}
+footer h4{color:#F3F4F6;margin:0 0 10px;font-family:Oswald,sans-serif;text-transform:uppercase;font-size:18px}
+.credit{border-top:1px solid #22252C;margin-top:28px;padding-top:18px;font-size:14px;text-align:center}
+.credit a{color:#C6FF3D;font-weight:700}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:30;width:60px;height:60px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.wa-float svg{width:32px;height:32px;fill:#fff}
+@media(max-width:760px){.links{display:none}h1{font-size:48px}.h2{font-size:34px}.row{grid-template-columns:1fr}section{padding:56px 0}.promo{padding:30px}.promo h2{font-size:30px}}
+</style>
+</head>
+<body>
+
+<div class="demo-bar">Esta es una <b>página de demostración</b> con un negocio inventado. ¿Quieres una así para tu gimnasio? <a href="https://denis-tumbay-web.vercel.app">Habla con Denis Tumbay</a></div>
+
+<header>
+<div class="wrap nav">
+<a class="logo" href="#"><i>T</i>Titán Gym</a>
+<nav class="links"><a href="#planes">Planes</a><a href="#horarios">Horarios</a><a href="#coaches">Coaches</a><a href="#unete">Únete</a></nav>
+<a class="btn btn-l" href="#unete">Clase gratis</a>
+</div>
+</header>
+
+<div class="hero">
+<div class="wrap">
+<div class="hero-t">
+<span class="tag">💪 Gimnasio en Huánuco</span>
+<h1>Entrena fuerte.<br><span>Vive mejor.</span></h1>
+<p class="lead">Máquinas modernas, clases grupales y coaches que te acompañan desde el primer día. Tu primera clase es gratis.</p>
+<div class="cta">
+<a class="btn btn-l" href="#unete">Reservar clase gratis</a>
+<a class="btn btn-o" href="#planes">Ver planes y precios</a>
+</div>
+</div>
+<div class="hero-art" aria-hidden="true">
+<svg viewBox="0 0 420 380">
+<circle cx="210" cy="190" r="170" fill="#1A1D23" stroke="#262A32" stroke-width="2"/>
+<g transform="rotate(-18 210 190)">
+<rect x="70" y="178" width="280" height="24" rx="12" fill="#C9CDD4"/>
+<rect x="88" y="118" width="36" height="144" rx="10" fill="#C6FF3D"/>
+<rect x="44" y="138" width="38" height="104" rx="10" fill="#8BE03A"/>
+<rect x="296" y="118" width="36" height="144" rx="10" fill="#C6FF3D"/>
+<rect x="338" y="138" width="38" height="104" rx="10" fill="#8BE03A"/>
+</g>
+<circle cx="340" cy="70" r="18" fill="#C6FF3D"/>
+<circle cx="74" cy="318" r="12" fill="#C6FF3D"/>
+</svg>
+</div>
+</div>
+</div>
+
+<div class="strip">
+<div class="wrap">
+<div><b>+40</b><span>máquinas y equipos</span></div>
+<div><b>6 a. m.</b><span>abrimos todos los días</span></div>
+<div><b>8</b><span>clases grupales por semana</span></div>
+<div><b>1.ª clase</b><span>totalmente gratis</span></div>
+</div>
+</div>
+
+<section>
+<div class="wrap">
+<h2 class="h2">Lo que encuentras aquí</h2>
+<p class="sub">Todo para que logres tu objetivo: bajar de peso, ganar músculo o simplemente sentirte mejor.</p>
+<div class="grid">
+<div class="card"><div class="ico">🏋️</div><h3>Zona de pesas</h3><p>Mancuernas, barras, racks y máquinas para todo el cuerpo.</p></div>
+<div class="card"><div class="ico">🏃</div><h3>Cardio</h3><p>Trotadoras, elípticas y bicicletas para quemar calorías.</p></div>
+<div class="card"><div class="ico">🔥</div><h3>Clases grupales</h3><p>Funcional, baile y spinning. Entrenar en grupo motiva más.</p></div>
+<div class="card"><div class="ico">📋</div><h3>Rutina personalizada</h3><p>Tu coach arma tu plan según tu objetivo y tu nivel.</p></div>
+</div>
+</div>
+</section>
+
+<section id="planes" class="alt">
+<div class="wrap">
+<h2 class="h2">Planes y precios</h2>
+<p class="sub">Sin matrícula escondida. Paga con efectivo, Yape o Plin.</p>
+<div class="plans">
+<div class="plan"><h3>Mensual</h3><div class="big">S/ 80<small> /mes</small></div><ul><li>Acceso libre de lunes a domingo</li><li>Zona de pesas y cardio</li><li>Rutina inicial</li></ul><a class="btn btn-o" href="#unete">Elegir mensual</a></div>
+<div class="plan hot"><h3>Trimestral</h3><div class="big">S/ 210<small> /3 meses</small></div><ul><li>Todo lo del plan mensual</li><li>Clases grupales incluidas</li><li>Evaluación física cada mes</li><li>Ahorras S/ 30</li></ul><a class="btn btn-l" href="#unete">Elegir trimestral</a></div>
+<div class="plan"><h3>Estudiante</h3><div class="big">S/ 65<small> /mes</small></div><ul><li>Con carné universitario o escolar</li><li>Zona de pesas y cardio</li><li>Horario de 6 a. m. a 4 p. m.</li></ul><a class="btn btn-o" href="#unete">Elegir estudiante</a></div>
+</div>
+</div>
+</section>
+
+<section id="horarios">
+<div class="wrap">
+<h2 class="h2">Horario de clases</h2>
+<p class="sub">El gimnasio abre de lunes a sábado de 6:00 a. m. a 10:00 p. m. y los domingos de 8:00 a. m. a 1:00 p. m.</p>
+<div class="tscroll">
+<table>
+<tr><th>Hora</th><th>Lunes</th><th>Martes</th><th>Miércoles</th><th>Jueves</th><th>Viernes</th></tr>
+<tr><td>7:00 a. m.</td><td>Funcional</td><td>—</td><td>Funcional</td><td>—</td><td>Funcional</td></tr>
+<tr><td>6:30 p. m.</td><td>Spinning</td><td>Baile</td><td>Spinning</td><td>Baile</td><td>Spinning</td></tr>
+<tr><td>8:00 p. m.</td><td>—</td><td>Funcional</td><td>—</td><td>Funcional</td><td>—</td></tr>
+</table>
+</div>
+</div>
+</section>
+
+<section id="coaches" class="alt">
+<div class="wrap">
+<h2 class="h2">Nuestros coaches</h2>
+<p class="sub">Te enseñan a entrenar bien y sin lesiones.</p>
+<div class="coaches">
+<div class="coach"><div class="av" style="background:#C6FF3D">JM</div><h3>Jorge Mendoza</h3><p>Fuerza y musculación</p></div>
+<div class="coach"><div class="av" style="background:#8BE03A">AR</div><h3>Andrea Ríos</h3><p>Funcional y baile</p></div>
+<div class="coach"><div class="av" style="background:#E5E7EB">KV</div><h3>Kevin Vargas</h3><p>Spinning y cardio</p></div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<div class="promo">
+<div><h2>Promo de enero</h2><p>Inscríbete este mes y la matrícula es gratis. Trae a un amigo y ambos ganan 1 semana extra.</p></div>
+<a class="btn" href="#unete">Quiero la promo</a>
+</div>
+</div>
+</section>
+
+<section id="unete" class="alt">
+<div class="wrap join">
+<div class="join-l">
+<h2 class="h2">Reserva tu clase gratis</h2>
+<p class="sub">Llena tus datos y se abrirá WhatsApp con tu mensaje listo. Te confirmamos el horario en minutos.</p>
+<div class="info">
+<div>📍<span><b>Dirección</b>Av. Ejemplo 456, Huánuco (dirección de muestra)</span></div>
+<div>🕕<span><b>Horario</b>Lun–Sáb: 6:00 a. m. – 10:00 p. m.<br>Dom: 8:00 a. m. – 1:00 p. m.</span></div>
+<div>📞<span><b>WhatsApp</b>999 999 999 (número de muestra)</span></div>
+</div>
+</div>
+<form id="f">
+<div class="row">
+<label>Tu nombre<input name="n" required placeholder="Ej.: Luis"></label>
+<label>Edad<input name="e" type="number" min="12" max="90" placeholder="Ej.: 24"></label>
+</div>
+<label>Tu objetivo<select name="o"><option>Bajar de peso</option><option>Ganar músculo</option><option>Mejorar mi salud</option><option>Prepararme para un deporte</option></select></label>
+<div class="row">
+<label>Plan que te interesa<select name="p"><option>Todavía no sé</option><option>Mensual</option><option>Trimestral</option><option>Estudiante</option></select></label>
+<label>Turno<select name="t"><option>Mañana</option><option>Tarde</option><option>Noche</option></select></label>
+</div>
+<button class="btn btn-l" type="submit">Enviar por WhatsApp</button>
+<p class="note">Demo: el mensaje llega a Denis Tumbay, el creador de esta página.</p>
+</form>
+</div>
+</section>
+
+<section style="padding-top:0" class="alt">
+<div class="wrap">
+<iframe class="map" loading="lazy" title="Mapa de Huánuco" src="https://www.google.com/maps?q=Plaza%20de%20Armas%2C%20Hu%C3%A1nuco%2C%20Per%C3%BA&output=embed"></iframe>
+</div>
+</section>
+
+<footer>
+<div class="wrap">
+<div class="cols">
+<div><h4>Titán Gym</h4>Gimnasio en Huánuco.<br>Entrena fuerte. Vive mejor.</div>
+<div><h4>Horario</h4>Lun–Sáb: 6 a. m. – 10 p. m.<br>Dom: 8 a. m. – 1 p. m.</div>
+<div><h4>Contacto</h4>Av. Ejemplo 456, Huánuco<br>WhatsApp 999 999 999</div>
+</div>
+<div class="credit">Página de demostración con un negocio inventado. Diseñada por <a href="https://denis-tumbay-web.vercel.app">Denis Tumbay</a> · Páginas web para negocios de Huánuco</div>
+</div>
+</footer>
+
+<a class="wa-float" aria-label="Escribir por WhatsApp" href="https://wa.me/51900202072?text=Hola%2C%20vi%20la%20demo%20de%20Tit%C3%A1n%20Gym%20y%20quiero%20una%20p%C3%A1gina%20as%C3%AD">
+<svg viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.2.6 4.4 1.7 6.3L3 29l7.3-1.9c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.3 1.1 1.2-4.2-.3-.4c-1-1.7-1.5-3.6-1.5-5.5C5.4 9.8 10.2 5.1 16 5.1s10.6 4.7 10.6 10.5S21.8 26.1 16 26.1zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.8-1.7-2.1s0-.5.1-.6l.5-.6c.2-.2.2-.4.3-.6s0-.4 0-.6-.7-1.7-1-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.7 1.2 3.1 1.3 3.3c.2.2 2.3 3.5 5.6 4.9.8.3 1.4.5 1.9.7.8.2 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.7-.4z"/></svg>
+</a>
+
+<script>
+document.getElementById('f').addEventListener('submit',function(e){
+e.preventDefault();
+var d=new FormData(this),q=encodeURIComponent;
+var msg='Hola Titán Gym 💪, quiero reservar mi clase gratis.%0A'+
+'*Nombre:* '+q(d.get('n'))+(d.get('e')?' ('+q(d.get('e'))+' años)':'')+'%0A'+
+'*Objetivo:* '+q(d.get('o'))+'%0A'+
+'*Plan:* '+q(d.get('p'))+'%0A'+
+'*Turno:* '+q(d.get('t'))+
+'%0A%0A(Mensaje enviado desde la demo de Denis Tumbay)';
+window.open('https://wa.me/51900202072?text='+msg,'_blank');
+});
+</script>
+</body>
+</html>
