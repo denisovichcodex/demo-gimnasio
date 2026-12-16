@@ -570,6 +570,9 @@ html{scroll-behavior:auto}
 </a>
 
 <script>
+/* hora de Perú (America/Lima, UTC-5 todo el año) sin importar la zona del aparato */
+function lima(){var d=new Date();return new Date(d.getTime()+(d.getTimezoneOffset()-300)*60000)}
+function ymd(d){return d.getFullYear()+"-"+("0"+(d.getMonth()+1)).slice(-2)+"-"+("0"+d.getDate()).slice(-2)}
 var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 /* ===== PLANES: datos del comparador (edítalos aquí) ===== */
@@ -636,7 +639,7 @@ function goForm(){var u=document.getElementById('unete');scrollTo({top:u.getBoun
 document.addEventListener('click',function(e){var b=e.target.closest('[data-plan]');if(!b)return;document.getElementById('fPlan').value=b.dataset.plan;goForm()});
 
 /* horario filtrable por día: abre en el día de hoy (si es domingo, en lunes) */
-var days=document.getElementById('days'),sched=document.getElementById('sched'),hoy=new Date().getDay(),dia=hoy===0?1:hoy;
+var days=document.getElementById('days'),sched=document.getElementById('sched'),hoy=lima().getDay(),dia=hoy===0?1:hoy;
 days.innerHTML=[1,2,3,4,5,6].map(function(d){return '<button type="button" role="tab" id="tab'+d+'" aria-controls="sched" data-d="'+d+'"><b>'+CORTO[d]+'</b><small>'+CLASES[d].length+' clases</small>'+(d===hoy?'<span class="today">Hoy</span>':'')+'</button>'}).join('');
 var fClase=document.getElementById('fClase');
 [1,2,3,4,5,6].forEach(function(d){CLASES[d].forEach(function(c){var o=document.createElement('option');o.textContent=c.c+', '+DIAS[d].toLowerCase()+' '+c.h;fClase.appendChild(o)})});
@@ -667,7 +670,7 @@ requestAnimationFrame(step)})},{threshold:.5});
 document.querySelectorAll('.cnt').forEach(function(el){co.observe(el)});
 
 /* cuenta regresiva hasta fin de enero */
-function tick(){var now=new Date(),y=now.getMonth()===0?now.getFullYear():now.getFullYear()+(now.getMonth()>0?1:0),end=new Date(y,1,1),ms=Math.max(end-now,0);
+function tick(){var now=lima(),y=now.getMonth()===0?now.getFullYear():now.getFullYear()+(now.getMonth()>0?1:0),end=new Date(y,1,1),ms=Math.max(end-now,0);
 document.getElementById('td').textContent=Math.floor(ms/864e5);document.getElementById('th').textContent=Math.floor(ms/36e5)%24;document.getElementById('tm').textContent=Math.floor(ms/6e4)%60}
 tick();setInterval(tick,30000);
 
