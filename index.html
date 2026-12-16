@@ -400,14 +400,14 @@ tick();setInterval(tick,30000);
 
 document.getElementById('f').addEventListener('submit',function(e){
 e.preventDefault();
-var d=new FormData(this),q=encodeURIComponent;
-var msg='Hola Titán Gym 💪, quiero reservar mi clase gratis.%0A'+
-'*Nombre:* '+q(d.get('n'))+(d.get('e')?' ('+q(d.get('e'))+' años)':'')+'%0A'+
-'*Objetivo:* '+q(d.get('o'))+'%0A'+
-'*Plan:* '+q(d.get('p'))+'%0A'+
-'*Turno:* '+q(d.get('t').toLowerCase())+
-'%0A%0A(Mensaje enviado desde la demo de nuByte)';
-window.open('https://wa.me/51900202072?text='+msg,'_blank');
+var d=new FormData(this);
+var msg='Hola Titán Gym 💪, quiero reservar mi clase gratis.\n'+
+'*Nombre:* '+d.get('n')+(d.get('e')?' ('+d.get('e')+' años)':'')+'\n'+
+'*Objetivo:* '+d.get('o')+'\n'+
+'*Plan:* '+d.get('p')+'\n'+
+'*Turno:* '+d.get('t').toLowerCase()+
+'\n\n(Mensaje enviado desde la demo de nuByte)';
+window.open('https://wa.me/51900202072?text='+encodeURIComponent(msg),'_blank');
 });
 </script>
 <script>
