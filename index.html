@@ -404,7 +404,7 @@ html{scroll-behavior:auto}
 <div class="hstats rv d3">
 <div><b class="cnt" data-to="40" data-pre="+">+40</b><span>máquinas y equipos</span></div>
 <div><b class="cnt" data-to="500" data-pre="+">+500</b><span>socios activos</span></div>
-<div><b>6 a. m.</b><span>abrimos todos los días</span></div>
+<div><b>6 a. m.</b><span>abrimos de lunes a sábado</span></div>
 </div>
 </div>
 </div>
@@ -430,7 +430,7 @@ html{scroll-behavior:auto}
 <div class="head"><div><span class="kicker rv">Planes y precios</span><h2 class="h2 rv d1">Elige tu <em>plan</em></h2></div>
 <p class="sub rv d2">Sin matrícula escondida. Paga con efectivo, Yape o Plin.</p></div>
 <div class="plans">
-<div class="plan rv"><h3>Mensual</h3><p class="desc">Para empezar a entrenar ya.</p><div class="price">S/ 80<small> /mes</small></div><ul><li>Acceso libre de lunes a domingo</li><li>Zona de pesas y cardio</li><li>Rutina inicial con tu coach</li><li class="no">Clases grupales</li><li class="no">Evaluación física mensual</li></ul><button class="btn btn-l" type="button" data-plan="Mensual">Elegir mensual</button></div>
+<div class="plan rv"><h3>Mensual</h3><p class="desc">Para empezar a entrenar ya.</p><div class="price">S/ 80<small> /mes</small></div><ul><li>Acceso en todo el horario del gym</li><li>Zona de pesas y cardio</li><li>Rutina inicial con tu coach</li><li class="no">Clases grupales</li><li class="no">Evaluación física mensual</li></ul><button class="btn btn-l" type="button" data-plan="Mensual">Elegir mensual</button></div>
 <div class="plan hot rv d1"><h3>Trimestral</h3><p class="desc">El favorito para ver resultados.</p><div class="old">Antes <s>S/ 240</s> · <b>ahorras S/ 30</b></div><div class="price">S/ 210<small> /3 meses</small></div><ul><li>Todo lo del plan mensual</li><li>Clases grupales ilimitadas</li><li>Evaluación física cada mes</li><li>Congela tu plan hasta 7 días</li></ul><button class="btn btn-o" type="button" data-plan="Trimestral">Elegir trimestral</button></div>
 <div class="plan rv d2"><h3>Estudiante</h3><p class="desc">Con carné universitario o escolar.</p><div class="price">S/ 65<small> /mes</small></div><ul><li>Zona de pesas y cardio</li><li>Horario de 6 a. m. a 4 p. m.</li><li>Rutina inicial</li><li class="no">Horario nocturno</li><li class="no">Clases grupales</li></ul><button class="btn btn-l" type="button" data-plan="Estudiante">Elegir estudiante</button></div>
 </div>
@@ -575,9 +575,9 @@ var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 /* ===== PLANES: datos del comparador (edítalos aquí) ===== */
 var PLANES=[
 {n:'Mensual',precio:'S/ 80',per:'/mes',mes:80,
- f:{acceso:'Lun a Dom, todo el día',pesas:1,rutina:1,clases:0,eval:0,congela:0,noche:1}},
+ f:{acceso:'Todo el horario del gym',pesas:1,rutina:1,clases:0,eval:0,congela:0,noche:1}},
 {n:'Trimestral',precio:'S/ 210',per:'/3 meses',mes:70,
- f:{acceso:'Lun a Dom, todo el día',pesas:1,rutina:1,clases:1,eval:1,congela:'Hasta 7 días',noche:1}},
+ f:{acceso:'Todo el horario del gym',pesas:1,rutina:1,clases:1,eval:1,congela:'Hasta 7 días',noche:1}},
 {n:'Estudiante',precio:'S/ 65',per:'/mes',mes:65,
  f:{acceso:'6 a. m. a 4 p. m.',pesas:1,rutina:1,clases:0,eval:0,congela:0,noche:0}}
 ];
