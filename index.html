@@ -407,7 +407,7 @@ tick();setInterval(tick,30000);
 document.getElementById('f').addEventListener('submit',function(e){
 e.preventDefault();
 var d=new FormData(this);
-var msg='Hola Titán Gym 💪, quiero reservar mi clase gratis.\n'+
+var msg='Hola Titán Gym, quiero reservar mi clase gratis.\n'+
 '*Nombre:* '+d.get('n')+(d.get('e')?' ('+d.get('e')+' años)':'')+'\n'+
 '*Objetivo:* '+d.get('o')+'\n'+
 '*Plan:* '+d.get('p')+'\n'+
