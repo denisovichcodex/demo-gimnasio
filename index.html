@@ -6,7 +6,8 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Titán Gym — Huánuco (demo)</title>
-<meta name="description" content="Página de demostración de un gimnasio en Huánuco, hecha por nuByte, agencia digital.">
+<meta name="description" content="Titán Gym en Huánuco: pesas, cardio, clases grupales y coaches. Tu primera clase es gratis. Página de demostración hecha por nuByte, agencia digital.">
+<link rel="canonical" href="https://titangym-demo.vercel.app/">
 <meta property="og:title" content="Titán Gym — Huánuco">
 <meta property="og:description" content="Entrena fuerte. Vive mejor. Tu primera clase es gratis.">
 <meta property="og:image" content="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1200&q=75">
@@ -25,7 +26,7 @@ h1,h2,h3,.logo,.big,.kicker{font-family:Oswald,Impact,sans-serif;text-transform:
 .demo-bar{background:var(--lime);color:var(--bg);font-size:14px;text-align:center;padding:8px 16px;position:relative;z-index:60}
 .demo-bar a{font-weight:700}
 
-header{position:fixed;left:0;right:0;top:36px;z-index:50;transition:background .3s,top .3s,box-shadow .3s}
+header{position:fixed;left:0;right:0;top:var(--hdtop,36px);z-index:50;transition:background .3s,top .3s,box-shadow .3s}
 header.scrolled{top:0;background:rgba(11,12,15,.9);backdrop-filter:blur(10px);box-shadow:0 1px 0 var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:16px 22px}
 .logo{font-size:27px;font-weight:700;text-decoration:none;display:flex;align-items:center;gap:10px;letter-spacing:.02em}
@@ -193,8 +194,10 @@ section{padding:68px 0}
 .promo{padding:40px 26px}.promo h2{font-size:38px}.promo img{width:100%;opacity:.15}
 .hstats{gap:26px}
 }
-@media(max-width:520px){.row,.goals{grid-template-columns:1fr}.nav .btn{padding:11px 16px;font-size:14px}header{top:58px}}
+@media(max-width:520px){.row,.goals{grid-template-columns:1fr}.nav .btn{padding:11px 16px;font-size:14px}header{top:var(--hdtop,58px)}}
 .wrap>*,.wrap>*>*{min-width:0}
+/* zonas táctiles de al menos 44 px */
+.btn,.logo{min-height:44px}
 .av{width:128px;height:128px;overflow:hidden}.av img{width:100%;height:100%;object-fit:cover;filter:grayscale(.15)}
 </style>
 </head>
@@ -205,14 +208,14 @@ section{padding:68px 0}
 <div class="topbar"><div class="wrap"><span>📍 Av. Ejemplo 456, Huánuco</span><span>🕕 Lun–Sáb 6 a. m.–10 p. m.</span><a href="#unete">📲 WhatsApp 999 999 999</a></div></div>
 <header id="hd">
 <div class="wrap nav">
-<a class="logo" href="#"><i>T</i>Titán Gym</a>
+<a class="logo" href="/" aria-label="Titán Gym, ir al inicio"><i>T</i>Titán Gym</a>
 <nav class="links"><a href="#zonas">Zonas</a><a href="#planes">Planes</a><a href="#horarios">Horarios</a><a href="#coaches">Coaches</a><a href="#unete">Únete</a></nav>
 <a class="btn btn-l" href="#unete">Clase gratis</a>
 </div>
 </header>
 
 <div class="hero">
-<img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1920&q=75" alt="Interior del gimnasio">
+<img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1600&q=70" alt="Interior del gimnasio Titán Gym">
 <div class="wrap">
 <span class="tag rv">💪 Gimnasio en Huánuco</span>
 <h1 class="rv d1">Entrena fuerte.<span>Vive mejor.</span></h1>
@@ -278,7 +281,7 @@ section{padding:68px 0}
 
 <section class="alt">
 <div class="wrap why">
-<div class="photo rv"><img loading="lazy" src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=1000&q=70" alt="Gimnasio"><div class="bdg"><b>5 años</b>entrenando a Huánuco</div></div>
+<div class="photo rv"><img loading="lazy" src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=1000&q=70" alt="Socios entrenando en Titán Gym"><div class="bdg"><b>5 años</b>entrenando a Huánuco</div></div>
 <div>
 <span class="kicker rv">Por qué Titán</span>
 <h2 class="h2 rv d1">No entrenas solo</h2>
@@ -298,9 +301,9 @@ section{padding:68px 0}
 <h2 class="h2 rv d1">Tu equipo</h2>
 <p class="sub rv d2">Te enseñan a entrenar bien y sin lesiones.</p>
 <div class="coaches">
-<div class="coach rv"><div class="av" style="background:var(--lime)"><img loading="lazy" src="https://images.unsplash.com/photo-1758875568932-0eefd3e60090?w=320&h=320&fit=crop&crop=faces&q=70" alt=""></div><h3>Jorge Mendoza</h3><p>Fuerza y musculación</p></div>
-<div class="coach rv d1"><div class="av" style="background:#E85A0C"><img loading="lazy" src="https://images.unsplash.com/photo-1589860518300-9eac95f784d9?w=320&h=320&fit=crop&crop=faces&q=70" alt=""></div><h3>Andrea Ríos</h3><p>Funcional y baile</p></div>
-<div class="coach rv d2"><div class="av" style="background:#E5E7EB"><img loading="lazy" src="https://images.unsplash.com/photo-1704223523169-52feeed90365?w=320&h=320&fit=crop&crop=faces&q=70" alt=""></div><h3>Kevin Vargas</h3><p>Spinning y cardio</p></div>
+<div class="coach rv"><div class="av" style="background:var(--lime)"><img loading="lazy" src="https://images.unsplash.com/photo-1758875568932-0eefd3e60090?w=320&h=320&fit=crop&crop=faces&q=70" alt="Foto del coach Jorge Mendoza"></div><h3>Jorge Mendoza</h3><p>Fuerza y musculación</p></div>
+<div class="coach rv d1"><div class="av" style="background:#E85A0C"><img loading="lazy" src="https://images.unsplash.com/photo-1589860518300-9eac95f784d9?w=320&h=320&fit=crop&crop=faces&q=70" alt="Foto de la coach Andrea Ríos"></div><h3>Andrea Ríos</h3><p>Funcional y baile</p></div>
+<div class="coach rv d2"><div class="av" style="background:#E5E7EB"><img loading="lazy" src="https://images.unsplash.com/photo-1704223523169-52feeed90365?w=320&h=320&fit=crop&crop=faces&q=70" alt="Foto del coach Kevin Vargas"></div><h3>Kevin Vargas</h3><p>Spinning y cardio</p></div>
 </div>
 </div>
 </section>
@@ -322,7 +325,7 @@ section{padding:68px 0}
 <section>
 <div class="wrap">
 <div class="promo rv">
-<img loading="lazy" src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=900&q=60" alt="">
+<img loading="lazy" src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=900&q=60" alt="Clase de entrenamiento funcional">
 <div class="in"><h2>Promo de enero</h2><p>Inscríbete este mes y la matrícula es gratis. Trae a un amigo y ambos ganan 1 semana extra.</p>
 <div class="timer" id="timer"><div><b id="td">0</b><span>días</span></div><div><b id="th">0</b><span>horas</span></div><div><b id="tm">0</b><span>min</span></div></div></div>
 <a class="btn" href="#unete">Quiero la promo</a>
@@ -385,6 +388,9 @@ section{padding:68px 0}
 
 <script>
 var hd=document.getElementById('hd');
+// el encabezado empieza debajo del aviso de demo y la barra de datos (cambian de alto en celular)
+function hdTop(){var tb=document.querySelector('.topbar');document.documentElement.style.setProperty('--hdtop',(tb.offsetTop+tb.offsetHeight)+'px')}
+hdTop();addEventListener('resize',hdTop);addEventListener('load',hdTop);
 addEventListener('scroll',function(){hd.classList.toggle('scrolled',scrollY>30)},{passive:true});
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
 document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});

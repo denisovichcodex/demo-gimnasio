@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://titangym-demo.vercel.app/sitemap.xml
