@@ -8,14 +8,26 @@
 <title>Titán Gym — Huánuco (demo)</title>
 <meta name="description" content="Titán Gym en Huánuco: pesas, cardio, clases grupales y coaches. Tu primera clase es gratis. Página de demostración hecha por nuByte, agencia digital.">
 <link rel="canonical" href="https://titangym-demo.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Titán Gym">
+<meta property="og:locale" content="es_PE">
+<meta property="og:url" content="https://titangym-demo.vercel.app/">
 <meta property="og:title" content="Titán Gym — Huánuco">
 <meta property="og:description" content="Entrena fuerte. Vive mejor. Tu primera clase es gratis.">
-<meta property="og:image" content="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1200&q=75">
+<meta property="og:image" content="https://titangym-demo.vercel.app/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Titán Gym en Huánuco: Entrena fuerte. Vive mejor.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Titán Gym — Huánuco">
+<meta name="twitter:description" content="Entrena fuerte. Vive mejor. Tu primera clase es gratis.">
+<meta name="twitter:image" content="https://titangym-demo.vercel.app/og.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://images.unsplash.com">
-<link rel="preload" as="image" href="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&h=1000&fit=crop&q=62&auto=format" media="(max-width:560px)">
-<link rel="preload" as="image" href="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1800&q=55&auto=format" media="(min-width:561px)">
+<link rel="preload" as="image" fetchpriority="high" href="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&h=1000&fit=crop&q=62&auto=format" media="(max-width:560px)">
+<link rel="preload" as="image" fetchpriority="high" href="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1800&q=55&auto=format" media="(min-width:561px)">
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root{--o:#FF6A1A;--o2:#E85A0C;--bg:#0B0C0F;--bg2:#111317;--card:#16181D;--line:#272B33;--mut:#A3AAB5;--txt:#F3F4F6;--ease:cubic-bezier(.2,.8,.2,1)}
@@ -135,8 +147,8 @@ section{padding:110px 0;scroll-margin-top:64px}
 .price small{font-family:Barlow,sans-serif;font-size:16px;color:var(--mut);text-transform:none}
 .plan .old{color:var(--mut);font-size:15px;margin-bottom:-8px}.plan .old b{color:#FFB37F}
 .plan ul{margin:0;padding:0;list-style:none;display:grid;gap:11px;color:#D1D5DB;font-size:16px}
-.plan li{display:flex;gap:10px}.plan li:before{content:"✓";color:var(--o);font-weight:700}
-.plan li.no{color:#7C8490;text-decoration:line-through}.plan li.no:before{content:"✗";color:#7C8490}
+.plan li{display:flex;gap:10px}content:"";width:16px;height:16px;flex:none;margin-top:4px;background:currentColor;-webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/contain no-repeat;}
+.plan li.no{color:#7C8490;text-decoration:line-through}.plan li.no:before{-webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 6 6 18M6 6l12 12'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M18 6 6 18M6 6l12 12'/%3E%3C/svg%3E");color:#7C8490}
 .plan .btn{margin-top:auto;width:100%}
 .btn-l{background:transparent;color:#fff;border:1.5px solid #3A3F49}.btn-l:hover{border-color:var(--o);color:var(--o)}
 
@@ -366,12 +378,16 @@ html{scroll-behavior:auto}
 *,*:before,*:after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}
 .rv{opacity:1;transform:none}
 }
+.i{width:20px;height:20px;flex:none;display:inline-block;vertical-align:-4px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.i.s{width:15px;height:15px;vertical-align:-2px;margin-right:2px}
+.f .ic .i,.info .ic .i{width:24px;height:24px}.f .ic .i,.info .ic .i,.topbar .i,.extras b .i{color:var(--o)}.marq .i.s{width:18px;height:18px;vertical-align:2px;margin:0}
+.lr{border:0;border-radius:22px;padding:30px 26px 24px;max-width:min(420px,calc(100vw - 40px));background:#16181D;color:#F3F4F6;box-shadow:0 30px 80px -20px rgba(0,0,0,.5);text-align:center}.lr::backdrop{background:rgba(10,12,14,.6)}.lr .ico{width:54px;height:54px;border-radius:50%;margin:0 auto 14px;display:grid;place-items:center;background:color-mix(in srgb,#C2410C 14%,transparent);color:#C2410C}.lr .ico .i{width:26px;height:26px}.lr h3{margin:0 0 8px;font-size:21px;line-height:1.25;color:#F3F4F6}.lr p{margin:0 0 20px;font-size:16px;line-height:1.55;opacity:.85}.lr button{min-height:48px;padding:0 28px;border:0;border-radius:999px;background:#C2410C;color:#fff;font:inherit;font-weight:700;cursor:pointer}.lr button:focus-visible{outline:3px solid #C2410C;outline-offset:3px}@media (prefers-reduced-motion:no-preference){.lr[open]{animation:lrIn .25s cubic-bezier(.2,.8,.2,1)}@keyframes lrIn{from{opacity:0;transform:translateY(12px) scale(.97)}}}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="i-book" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></symbol><symbol id="i-card" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol><symbol id="i-dumbbell" viewBox="0 0 24 24"><path d="M14.4 14.4 9.6 9.6"/><path d="M18.7 21.5a2 2 0 1 1-2.9-2.8l-1.7 1.7a2 2 0 1 1-2.9-2.8l6.4-6.4a2 2 0 1 1 2.8 2.9l-1.7 1.7a2 2 0 1 1 2.8 2.9z"/><path d="m21.5 21.5-1.4-1.4"/><path d="M3.9 3.9 2.5 2.5"/><path d="M6.4 12.8a2 2 0 1 1-2.8-2.9l1.7-1.7a2 2 0 1 1-2.8-2.9l2.8-2.8a2 2 0 1 1 2.9 2.8l1.7-1.7a2 2 0 1 1 2.8 2.9z"/></symbol><symbol id="i-flame" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.4-.5-2-1-3-1.1-2.1-.2-4.1 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.2.4-2.3 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol><symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.5-1.5 3-3.2 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.8 0-3 .5-4.5 2-1.5-1.5-2.7-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4 3 5.5l7 7Z"/></symbol><symbol id="i-list" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M12 11h4"/><path d="M12 16h4"/><path d="M8 11h.01"/><path d="M8 16h.01"/></symbol><symbol id="i-mobile" viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-5.5 10.2-7.4 11.8a1 1 0 0 1-1.2 0C9.5 20.2 4 15 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol><symbol id="i-plane" viewBox="0 0 24 24"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></symbol><symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M11.5 2.3a.5.5 0 0 1 1 0l2.3 4.7a2 2 0 0 0 1.6 1.2l5.2.7a.5.5 0 0 1 .3.9l-3.8 3.7a2 2 0 0 0-.6 1.9l.9 5.1a.5.5 0 0 1-.8.6l-4.6-2.4a2 2 0 0 0-2 0L6.4 21a.5.5 0 0 1-.8-.6l.9-5.1a2 2 0 0 0-.6-1.9L2.2 9.8a.5.5 0 0 1 .3-.9l5.1-.7a2 2 0 0 0 1.6-1.2z"/></symbol><symbol id="i-ticket" viewBox="0 0 24 24"><path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"/><path d="M13 5v2"/><path d="M13 17v2"/><path d="M13 11v2"/></symbol><symbol id="i-trend" viewBox="0 0 24 24"><path d="m22 7-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></symbol><symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.7V17c0 .6-.5 1-1 1.2C7.9 18.8 7 20.2 7 22"/><path d="M14 14.7V17c0 .6.5 1 1 1.2 1.1.6 2 2 2 3.8"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></symbol><symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol></defs></svg>
 
 <div class="demo-bar">Esta es una <b>página de demostración</b> con un negocio inventado. ¿Quieres una así para tu gimnasio? <a href="https://denis-tumbay-web.vercel.app">Habla con nuByte</a></div>
-<div class="topbar"><div class="wrap"><span>📍 Av. Ejemplo 456, Huánuco</span><span>🕕 Lun–Sáb 6 a. m.–10 p. m.</span><a href="#unete">📲 WhatsApp 999 999 999</a></div></div>
+<div class="topbar"><div class="wrap"><span><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg> Av. Ejemplo 456, Huánuco</span><span><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg> Lun–Sáb 6 a. m.–10 p. m.</span><a href="#unete"><svg class="i" aria-hidden="true"><use href="#i-mobile"/></svg> WhatsApp 999 999 999</a></div></div>
 
 <header id="hd">
 <div class="wrap nav">
@@ -409,7 +425,7 @@ html{scroll-behavior:auto}
 </div>
 </div>
 
-<div class="marq" aria-hidden="true"><div><span>Pesas</span>★<span>Cardio</span>★<span>Funcional</span>★<span>Spinning</span>★<span>Baile</span>★<span>Rutina personalizada</span>★<span>1.ª clase gratis</span>★<span>Pesas</span>★<span>Cardio</span>★<span>Funcional</span>★<span>Spinning</span>★<span>Baile</span>★<span>Rutina personalizada</span>★<span>1.ª clase gratis</span>★</div></div>
+<div class="marq" aria-hidden="true"><div><span>Pesas</span><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><span>Cardio</span><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><span>Funcional</span><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><span>Spinning</span><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><span>Baile</span><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><span>Rutina personalizada</span><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><span>1.ª clase gratis</span><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><span>Pesas</span><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><span>Cardio</span><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><span>Funcional</span><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><span>Spinning</span><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><span>Baile</span><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><span>Rutina personalizada</span><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><span>1.ª clase gratis</span><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg></div></div>
 
 <section id="zonas">
 <div class="wrap">
@@ -449,7 +465,7 @@ html{scroll-behavior:auto}
 <p class="verdict" id="verdict" aria-live="polite"></p>
 </div>
 
-<div class="extras rv"><div><b>🎟️ Pase diario S/ 10</b><span>Ven a probar un día sin compromiso.</span></div><div><b>✈️ ¿Viajas?</b><span>Congela tu plan y no pierdes tus días.</span></div><div><b>💳 Paga en 2 partes</b><span>Divide el pago de tu mes sin recargo.</span></div></div>
+<div class="extras rv"><div><b><svg class="i" aria-hidden="true"><use href="#i-ticket"/></svg> Pase diario S/ 10</b><span>Ven a probar un día sin compromiso.</span></div><div><b><svg class="i" aria-hidden="true"><use href="#i-plane"/></svg> ¿Viajas?</b><span>Congela tu plan y no pierdes tus días.</span></div><div><b><svg class="i" aria-hidden="true"><use href="#i-card"/></svg> Paga en 2 partes</b><span>Divide el pago de tu mes sin recargo.</span></div></div>
 </div>
 </section>
 
@@ -471,9 +487,9 @@ html{scroll-behavior:auto}
 <h2 class="h2 rv d1">No entrenas <em>solo</em></h2>
 <p class="sub rv d2" style="margin-bottom:28px">Te acompañamos desde el primer día para que no abandones y veas resultados.</p>
 <div class="feat">
-<div class="f rv"><div class="ic">📋</div><div><h3>Rutina personalizada</h3><p>Según tu objetivo, tu nivel y tu tiempo disponible.</p></div></div>
-<div class="f rv d1"><div class="ic">📈</div><div><h3>Evaluación mensual</h3><p>Medimos tu avance: peso, medidas y fuerza.</p></div></div>
-<div class="f rv d2"><div class="ic">📲</div><div><h3>Seguimiento por WhatsApp</h3><p>Te recordamos tus clases y resolvemos tus dudas.</p></div></div>
+<div class="f rv"><div class="ic"><svg class="i" aria-hidden="true"><use href="#i-list"/></svg></div><div><h3>Rutina personalizada</h3><p>Según tu objetivo, tu nivel y tu tiempo disponible.</p></div></div>
+<div class="f rv d1"><div class="ic"><svg class="i" aria-hidden="true"><use href="#i-trend"/></svg></div><div><h3>Evaluación mensual</h3><p>Medimos tu avance: peso, medidas y fuerza.</p></div></div>
+<div class="f rv d2"><div class="ic"><svg class="i" aria-hidden="true"><use href="#i-mobile"/></svg></div><div><h3>Seguimiento por WhatsApp</h3><p>Te recordamos tus clases y resolvemos tus dudas.</p></div></div>
 </div>
 </div>
 </div>
@@ -496,9 +512,9 @@ html{scroll-behavior:auto}
 <div class="head"><div><span class="kicker rv">Opiniones</span><h2 class="h2 rv d1">Lo que dicen<br>los <em>socios</em></h2></div>
 <p class="sub rv d2">Aquí irían las reseñas reales de Google de tu gimnasio.</p></div>
 <div class="reviews">
-<div class="r rv"><span class="stars">★★★★★</span><p>“Bajé 8 kilos en 3 meses. El coach me armó una rutina que sí podía cumplir con mi trabajo.”</p><div class="who"><div>M</div><span><b>Milagros</b><small>Socia hace 1 año</small></span></div></div>
-<div class="r rv d1"><span class="stars">★★★★★</span><p>“Las máquinas están en buen estado y nunca hay que esperar mucho. Las clases de spinning son lo máximo.”</p><div class="who"><div>D</div><span><b>Diego</b><small>Socio hace 6 meses</small></span></div></div>
-<div class="r rv d2"><span class="stars">★★★★★</span><p>“Como estudiante el plan me queda perfecto. Voy en las mañanas antes de clases.”</p><div class="who"><div>K</div><span><b>Kiara</b><small>Plan estudiante</small></span></div></div>
+<div class="r rv"><span class="stars" role="img" aria-label="5 de 5 estrellas"><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg></span><p>“Bajé 8 kilos en 3 meses. El coach me armó una rutina que sí podía cumplir con mi trabajo.”</p><div class="who"><div>M</div><span><b>Milagros</b><small>Socia hace 1 año</small></span></div></div>
+<div class="r rv d1"><span class="stars" role="img" aria-label="5 de 5 estrellas"><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg></span><p>“Las máquinas están en buen estado y nunca hay que esperar mucho. Las clases de spinning son lo máximo.”</p><div class="who"><div>D</div><span><b>Diego</b><small>Socio hace 6 meses</small></span></div></div>
+<div class="r rv d2"><span class="stars" role="img" aria-label="5 de 5 estrellas"><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg><svg class="i s" aria-hidden="true"><use href="#i-star"/></svg></span><p>“Como estudiante el plan me queda perfecto. Voy en las mañanas antes de clases.”</p><div class="who"><div>K</div><span><b>Kiara</b><small>Plan estudiante</small></span></div></div>
 </div>
 <p class="note-ex">Opiniones de ejemplo para esta demostración.</p>
 </div>
@@ -523,9 +539,9 @@ html{scroll-behavior:auto}
 <div class="cupos rv d1"><i></i>Quedan <b>6 cupos</b> de clase gratis esta semana</div>
 <p class="sub rv d2" style="margin-bottom:28px">Llena tus datos y se abrirá WhatsApp con tu mensaje listo. Te confirmamos el horario en minutos.</p>
 <div class="info rv d3">
-<div><span class="ic">📍</span><span><b>Dirección</b>Av. Ejemplo 456, Huánuco (dirección de muestra)</span></div>
-<div><span class="ic">🕕</span><span><b>Horario</b>Lun–Sáb: 6:00 a. m. – 10:00 p. m. · Dom: 8:00 a. m. – 1:00 p. m.</span></div>
-<div><span class="ic">📞</span><span><b>WhatsApp</b>999 999 999 (número de muestra)</span></div>
+<div><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg></span><span><b>Dirección</b>Av. Ejemplo 456, Huánuco (dirección de muestra)</span></div>
+<div><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg></span><span><b>Horario</b>Lun–Sáb: 6:00 a. m. – 10:00 p. m. · Dom: 8:00 a. m. – 1:00 p. m.</span></div>
+<div><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg></span><span><b>WhatsApp</b>999 999 999 (número de muestra)</span></div>
 </div>
 </div>
 <form id="f" class="rv d2">
@@ -536,10 +552,10 @@ html{scroll-behavior:auto}
 </div>
 <div><label style="margin-bottom:8px">Tu objetivo</label>
 <div class="goals">
-<input type="radio" name="o" id="o1" value="Bajar de peso" checked><label for="o1">🔥 Bajar de peso</label>
-<input type="radio" name="o" id="o2" value="Ganar músculo"><label for="o2">💪 Ganar músculo</label>
-<input type="radio" name="o" id="o3" value="Mejorar mi salud"><label for="o3">❤️ Mejorar mi salud</label>
-<input type="radio" name="o" id="o4" value="Prepararme para un deporte"><label for="o4">⚽ Un deporte</label>
+<input type="radio" name="o" id="o1" value="Bajar de peso" checked><label for="o1"><svg class="i" aria-hidden="true"><use href="#i-flame"/></svg> Bajar de peso</label>
+<input type="radio" name="o" id="o2" value="Ganar músculo"><label for="o2"><svg class="i" aria-hidden="true"><use href="#i-dumbbell"/></svg> Ganar músculo</label>
+<input type="radio" name="o" id="o3" value="Mejorar mi salud"><label for="o3"><svg class="i" aria-hidden="true"><use href="#i-heart"/></svg> Mejorar mi salud</label>
+<input type="radio" name="o" id="o4" value="Prepararme para un deporte"><label for="o4"><svg class="i" aria-hidden="true"><use href="#i-trophy"/></svg> Un deporte</label>
 </div></div>
 <div class="row">
 <label>Plan que te interesa<select name="p" id="fPlan"><option>Todavía no sé</option><option>Mensual</option><option>Trimestral</option><option>Estudiante</option></select></label>
@@ -561,7 +577,7 @@ html{scroll-behavior:auto}
 <div><h4>Horario</h4>Lun–Sáb: 6 a. m. – 10 p. m.<br>Dom: 8 a. m. – 1 p. m.</div>
 <div><h4>Contacto</h4>Av. Ejemplo 456, Huánuco<br>WhatsApp 999 999 999</div>
 </div>
-<div class="credit"><a href="#unete">📕 Libro de reclamaciones</a> · Página de demostración con un negocio inventado. Fotos: Unsplash. Diseñada por <a href="https://denis-tumbay-web.vercel.app">nuByte</a> · Agencia digital</div>
+<div class="credit"><a href="#libro-de-reclamaciones" role="button" aria-haspopup="dialog" data-lr><svg class="i" aria-hidden="true"><use href="#i-book"/></svg> Libro de reclamaciones</a> · Página de demostración con un negocio inventado. Fotos: Unsplash. Diseñada por <a href="https://denis-tumbay-web.vercel.app">nuByte</a> · Agencia digital</div>
 </div>
 </footer>
 
@@ -618,7 +634,7 @@ navState();
 /* comparador de planes */
 var sel=[0,1],cmpT=document.getElementById('cmpT'),onlyDif=document.getElementById('onlyDif');
 document.querySelectorAll('.seg').forEach(function(s){s.innerHTML=PLANES.map(function(p,i){return '<button type="button" data-i="'+i+'">'+p.n+'</button>'}).join('')});
-function val(v){return v===1?'<span class="y" aria-label="Sí">✓</span>':v===0?'<span class="n" aria-label="No">✗</span>':'<span class="tx">'+v+'</span>'}
+function val(v){return v===1?'<span class="y" aria-label="Sí"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span>':v===0?'<span class="n" aria-label="No"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></span>':'<span class="tx">'+v+'</span>'}
 function drawCmp(anim){
 document.querySelectorAll('.seg').forEach(function(s){var k=+s.dataset.slot;s.querySelectorAll('button').forEach(function(b){var i=+b.dataset.i;b.setAttribute('aria-pressed',i===sel[k]);b.disabled=i===sel[1-k]})});
 var a=PLANES[sel[0]],b=PLANES[sel[1]];
@@ -689,6 +705,19 @@ window.open('https://wa.me/51900202072?text='+encodeURIComponent(msg),'_blank');
 </script>
 <script>
 if(/[?&]static/.test(location.search)){addEventListener('load',function(){document.querySelectorAll('.rv').forEach(function(e){e.classList.add('in')});document.querySelectorAll('.cnt').forEach(function(e){var v=+e.dataset.to;e.textContent=(e.dataset.pre||'')+v.toLocaleString('es-PE')+(e.dataset.suf||'')})});document.querySelectorAll('img[loading=lazy]').forEach(function(i){i.loading='eager'})}
+/* Libro de reclamaciones: aviso de demo */
+document.addEventListener('click',function(e){var a=e.target.closest('[data-lr]');if(!a)return;e.preventDefault();var lr=document.getElementById('libro-de-reclamaciones');if(lr.showModal)lr.showModal();else alert(lr.querySelector('p').textContent)});
+document.addEventListener('click',function(e){if(e.target.id==='libro-de-reclamaciones')e.target.close()});
+/* anclas: la sección aterriza con su título visible bajo el menú fijo, aunque carguen fotos en el camino */
+(function(){
+var H=function(){var s=document.querySelector('section');return parseFloat(s&&getComputedStyle(s).scrollMarginTop)||64};
+function ir(el){var beh=matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',n=0,last=-1,quieto=0,t0=Date.now();
+function y(){var m=Math.max(parseFloat(getComputedStyle(el).scrollMarginTop)||0,H());return Math.max(0,Math.round(el.getBoundingClientRect().top+scrollY-m))}
+scrollTo({top:y(),behavior:beh});
+var t=setInterval(function(){if(Math.abs(scrollY-last)<1){if(++quieto>=2){if(Math.abs(y()-scrollY)>3&&n<5){n++;quieto=0;scrollTo({top:y(),behavior:beh})}else clearInterval(t)}}else quieto=0;last=scrollY;if(Date.now()-t0>7000)clearInterval(t)},120)}
+document.addEventListener('click',function(e){if(e.defaultPrevented||e.button||e.metaKey||e.ctrlKey)return;var a=e.target.closest('a[href^="#"]');if(!a)return;var id=a.getAttribute('href');if(id.length<2)return;var el;try{el=document.querySelector(id)}catch(_){return}if(!el)return;e.preventDefault();history.pushState(null,'',id);requestAnimationFrame(function(){ir(el)})});
+})();
 </script>
+<dialog class="lr" id="libro-de-reclamaciones" aria-labelledby="lrT"><div class="ico"><svg class="i" aria-hidden="true"><use href="#i-book"/></svg></div><h3 id="lrT">Libro de reclamaciones</h3><p>Aquí va el Libro de reclamaciones virtual de tu negocio. Lo incluimos en tu página real.</p><form method="dialog"><button>Entendido</button></form></dialog>
 </body>
 </html>
