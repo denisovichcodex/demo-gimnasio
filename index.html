@@ -159,7 +159,7 @@ section{padding:110px 0;scroll-margin-top:64px}
 .light .plan:hover{border-color:#B9B2A6;box-shadow:0 30px 50px -34px rgba(0,0,0,.35)}
 .light .plan .desc,.light .price small{color:#5A606A}
 .light .plan ul{color:#2B2F36}
-.light .plan li.no,.light .plan li.no:before{color:#80868F}
+.light .plan li.no,.light .plan li.no:before{color:#6B7280}
 .light .plan.hot{background:var(--bg);border:0;color:#fff}
 .light .plan.hot .desc,.light .plan.hot .price small,.light .plan.hot .old{color:#A3AAB5}
 .light .plan.hot ul{color:#D1D5DB}
@@ -437,6 +437,7 @@ html{scroll-behavior:auto}
 <a class="btn btn-o" href="#unete">Reservar clase gratis</a>
 </nav>
 
+<main>
 <div class="hero">
 <picture>
 <source media="(max-width:560px)" srcset="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&h=1000&fit=crop&q=62&auto=format">
@@ -603,6 +604,8 @@ html{scroll-behavior:auto}
 <div class="wrap"><iframe class="map rv" loading="lazy" title="Mapa de Huánuco" src="https://www.google.com/maps?q=Plaza%20de%20Armas%2C%20Hu%C3%A1nuco%2C%20Per%C3%BA&output=embed"></iframe></div>
 </section>
 
+</main>
+
 <footer>
 <div class="wrap">
 <div class="cols">
@@ -668,7 +671,7 @@ navState();
 /* comparador de planes */
 var sel=[0,1],cmpT=document.getElementById('cmpT'),onlyDif=document.getElementById('onlyDif');
 document.querySelectorAll('.seg').forEach(function(s){s.innerHTML=PLANES.map(function(p,i){return '<button type="button" data-i="'+i+'">'+p.n+'</button>'}).join('')});
-function val(v){return v===1?'<span class="y" aria-label="Sí"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span>':v===0?'<span class="n" aria-label="No"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></span>':'<span class="tx">'+v+'</span>'}
+function val(v){return v===1?'<span class="y" role="img" aria-label="Sí"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg></span>':v===0?'<span class="n" role="img" aria-label="No"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></span>':'<span class="tx">'+v+'</span>'}
 function drawCmp(anim){
 document.querySelectorAll('.seg').forEach(function(s){var k=+s.dataset.slot;s.querySelectorAll('button').forEach(function(b){var i=+b.dataset.i;b.setAttribute('aria-pressed',i===sel[k]);b.disabled=i===sel[1-k]})});
 var a=PLANES[sel[0]],b=PLANES[sel[1]];
