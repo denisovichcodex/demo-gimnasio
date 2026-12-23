@@ -27,6 +27,9 @@
 <link rel="preload" as="image" fetchpriority="high" href="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&h=1000&fit=crop&q=62&auto=format" media="(max-width:560px)">
 <link rel="preload" as="image" fetchpriority="high" href="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1800&q=55&auto=format" media="(min-width:561px)">
 <link rel="preload" href="/fonts/anton.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"ExerciseGym","@id":"https://titangym-demo.vercel.app/#negocio","name":"Titán Gym (demo)","description":"Página de demostración de un gimnasio inventado, hecha por nuByte. Pesas, cardio y clases grupales en Huánuco.","priceRange":"S/ 10 - S/ 210","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"06:00","closes":"22:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"08:00","closes":"13:00"}],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Planes","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"Plan mensual"},"price":80,"priceCurrency":"PEN"},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Plan trimestral (3 meses)"},"price":210,"priceCurrency":"PEN"},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Plan estudiante (mensual)"},"price":65,"priceCurrency":"PEN"},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Pase diario"},"price":10,"priceCurrency":"PEN"}]},"url":"https://titangym-demo.vercel.app/","image":"https://titangym-demo.vercel.app/og.jpg","currenciesAccepted":"PEN","address":{"@type":"PostalAddress","addressLocality":"Huánuco","addressRegion":"Huánuco","addressCountry":"PE"},"areaServed":{"@type":"City","name":"Huánuco"}},{"@type":"FAQPage","@id":"https://titangym-demo.vercel.app/#preguntas","inLanguage":"es-PE","mainEntity":[{"@type":"Question","name":"¿Cuánto cuesta el gimnasio al mes?","acceptedAnswer":{"@type":"Answer","text":"El plan mensual cuesta S/ 80. El trimestral, S/ 210 por 3 meses, que sale a S/ 70 al mes. Para estudiantes, S/ 65 al mes."}},{"@type":"Question","name":"¿Puedo pagar solo un día?","acceptedAnswer":{"@type":"Answer","text":"Sí. El pase diario cuesta S/ 10 y sirve para probar el gimnasio sin compromiso."}},{"@type":"Question","name":"¿La primera clase es gratis?","acceptedAnswer":{"@type":"Answer","text":"Sí. Llena el formulario, elige la clase que quieres probar y envía el mensaje por WhatsApp. Te confirmamos el horario por ahí."}},{"@type":"Question","name":"Nunca he entrenado, ¿puedo empezar?","acceptedAnswer":{"@type":"Answer","text":"Sí. Todos los planes incluyen una rutina inicial con un coach, que te enseña a usar las máquinas."}},{"@type":"Question","name":"¿Las clases grupales están incluidas?","acceptedAnswer":{"@type":"Answer","text":"Están incluidas en el plan trimestral. Con el mensual y el de estudiante usas la zona de pesas y cardio."}},{"@type":"Question","name":"¿Qué pasa si viajo?","acceptedAnswer":{"@type":"Answer","text":"Con el plan trimestral puedes congelar hasta 7 días y no los pierdes."}},{"@type":"Question","name":"¿A qué hora abren?","acceptedAnswer":{"@type":"Answer","text":"De lunes a sábado de 6:00 a. m. a 10:00 p. m. y los domingos de 8:00 a. m. a 1:00 p. m."}},{"@type":"Question","name":"¿Titán Gym es un gimnasio real?","acceptedAnswer":{"@type":"Answer","text":"No. Es una demostración de nuByte, agencia digital de Huánuco. Los precios, los coaches y las opiniones son de ejemplo, y los mensajes llegan a nuByte."}}]}]}
+</script>
 <style>
 /* fuentes propias (WOFF2) */
 @font-face{font-family:'Anton';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/anton.woff2) format('woff2')}
@@ -300,10 +303,6 @@ section{padding:110px 0;scroll-margin-top:64px}
 .promo h2{margin:0 0 10px;font-size:clamp(44px,5.6vw,72px);line-height:1.1}
 .promo p{margin:0;font-size:19px;color:#D1D5DB}
 .promo .btn{margin-top:26px}
-.timer{display:flex;gap:10px;margin-top:22px}
-.timer div{background:rgba(255,255,255,.08);color:#fff;border-radius:14px;padding:10px 14px;text-align:center;min-width:72px}
-.timer b{display:block;font-family:Anton,sans-serif;font-weight:400;font-size:32px;line-height:1}
-.timer span{font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:#C9CDD4}
 
 /* únete */
 .join{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:start}
@@ -323,8 +322,6 @@ form .btn{width:100%}
 form.pulse{animation:fpulse 1s var(--ease)}
 @keyframes fpulse{30%{box-shadow:0 0 0 6px rgba(255,255,255,.35)}}
 .note{font-size:14px;color:#8A919C;margin:0;text-align:center}
-.cupos{display:inline-flex;align-items:center;gap:10px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:8px 16px;font-size:15px;margin:4px 0 18px}
-.cupos i{width:9px;height:9px;border-radius:50%;background:#22C55E;box-shadow:0 0 0 4px rgba(34,197,94,.25)}
 .info{display:grid;gap:12px}
 .info div{display:flex;gap:14px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px;line-height:1.5;color:#C9CDD4}
 .info .ic{flex:none;width:42px;height:42px;border-radius:12px;background:rgba(255,255,255,.06);display:flex;align-items:center;justify-content:center;font-size:20px}
@@ -406,7 +403,6 @@ h1{font-size:62px}
 .row,.goals{grid-template-columns:1fr}
 form{padding:24px 18px}
 footer .cols{grid-template-columns:1fr}
-.timer div{min-width:0;flex:1}
 .promo .btn{width:100%}
 }
 @media (prefers-reduced-motion:reduce){
@@ -435,6 +431,16 @@ body{line-height:1.5}
 .sub{max-width:560px}
 .only input{flex:none;min-height:0;height:26px;padding:0;border:0}
 .cmp-t tfoot td{line-height:1.4}.note{max-width:56ch}
+/* preguntas frecuentes y casilla de aceptación */
+.faq{max-width:820px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:56px;padding:12px 0;font-weight:700;font-size:18px;line-height:1.35;cursor:pointer;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";font-size:26px;font-weight:400;line-height:1;transition:transform .25s var(--ease)}
+.faq details[open] summary:after{transform:rotate(45deg)}
+.faq p{margin:0 0 18px;color:var(--mut);max-width:62ch;line-height:1.6}
+.acepto{grid-template-columns:26px 1fr;gap:12px;align-items:start;min-height:44px;font-weight:400;font-size:16px;line-height:1.45}
+.acepto input{width:26px;height:26px;min-height:0;margin:0;padding:0;accent-color:#fff}
 </style>
 </head>
 <body>
@@ -579,8 +585,7 @@ body{line-height:1.5}
 <div class="wrap">
 <div class="promo rv">
 <img loading="lazy" src="https://images.unsplash.com/photo-1517130038641-a774d04afb3c?w=900&q=55&auto=format" alt="Socios en una clase grupal con música">
-<div class="in"><h2>Promo de enero</h2><p>Inscríbete este mes y la matrícula es gratis. Trae a un amigo y ambos ganan 1 semana extra.</p>
-<div class="timer" id="timer"><div><b id="td">0</b><span>días</span></div><div><b id="th">0</b><span>horas</span></div><div><b id="tm">0</b><span>min</span></div></div>
+<div class="in"><h2>Promo de enero</h2><p>Inscríbete en enero y la matrícula es gratis. Trae a un amigo y ambos ganan 1 semana extra.</p>
 <a class="btn btn-o" href="#unete">Reservar clase gratis</a></div>
 </div>
 </div>
@@ -591,7 +596,6 @@ body{line-height:1.5}
 <div>
 <span class="kicker rv">Únete</span>
 <h2 class="h2 rv d1">Reserva tu clase <em>gratis</em></h2>
-<div class="cupos rv d1"><i></i><span>Quedan <b>6 cupos</b> de clase gratis esta semana</span></div>
 <p class="sub rv d2" style="margin-bottom:28px">Llena tus datos y se abrirá WhatsApp con tu mensaje listo. Te confirmamos el horario en minutos.</p>
 <div class="info rv d3">
 <div><span class="ic"><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg></span><span><b>Dirección</b>Dirección de muestra, Huánuco</span></div>
@@ -602,7 +606,7 @@ body{line-height:1.5}
 <form id="f" class="rv d2">
 <h3>Tu clase gratis</h3>
 <div class="row">
-<label>Tu nombre<input name="n" required placeholder="Ej.: Luis"></label>
+<label>Tu nombre<input name="n" required maxlength="60" placeholder="Ej.: Luis"></label>
 <label>Edad<input name="e" type="number" min="12" max="90" placeholder="Ej.: 24"></label>
 </div>
 <div><label style="margin-bottom:8px">Tu objetivo</label>
@@ -617,11 +621,27 @@ body{line-height:1.5}
 <label>Turno<select name="t" id="fTurno"><option>Mañana</option><option>Tarde</option><option>Noche</option></select></label>
 </div>
 <label>Clase que quieres probar<select name="c" id="fClase"><option>Sala libre (pesas y cardio)</option></select></label>
+<label class="acepto"><input type="checkbox" name="ok" required><span>Acepto que usen estos datos para reservar mi clase, según la <a href="/privacidad.html">política de privacidad</a>.</span></label>
 <button class="btn btn-o" type="submit">Reservar clase gratis</button>
 <p class="note">Se abre WhatsApp con tu mensaje ya escrito. Demo: el mensaje llega a nuByte, la agencia que creó esta página.</p>
 </form>
 </div>
 <div class="wrap"><iframe class="map rv" loading="lazy" title="Mapa de Huánuco" src="https://www.google.com/maps?q=Plaza%20de%20Armas%2C%20Hu%C3%A1nuco%2C%20Per%C3%BA&output=embed"></iframe></div>
+</section>
+<section id="preguntas">
+<div class="wrap">
+<span class="kicker rv">Preguntas</span><h2 class="h2 rv d1">Antes de <em>empezar</em></h2>
+<div class="faq rv d2">
+<details><summary>¿Cuánto cuesta el gimnasio al mes?</summary><p>El plan mensual cuesta S/ 80. El trimestral, S/ 210 por 3 meses, que sale a S/ 70 al mes. Para estudiantes, S/ 65 al mes.</p></details>
+<details><summary>¿Puedo pagar solo un día?</summary><p>Sí. El pase diario cuesta S/ 10 y sirve para probar el gimnasio sin compromiso.</p></details>
+<details><summary>¿La primera clase es gratis?</summary><p>Sí. Llena el formulario, elige la clase que quieres probar y envía el mensaje por WhatsApp. Te confirmamos el horario por ahí.</p></details>
+<details><summary>Nunca he entrenado, ¿puedo empezar?</summary><p>Sí. Todos los planes incluyen una rutina inicial con un coach, que te enseña a usar las máquinas.</p></details>
+<details><summary>¿Las clases grupales están incluidas?</summary><p>Están incluidas en el plan trimestral. Con el mensual y el de estudiante usas la zona de pesas y cardio.</p></details>
+<details><summary>¿Qué pasa si viajo?</summary><p>Con el plan trimestral puedes congelar hasta 7 días y no los pierdes.</p></details>
+<details><summary>¿A qué hora abren?</summary><p>De lunes a sábado de 6:00 a. m. a 10:00 p. m. y los domingos de 8:00 a. m. a 1:00 p. m.</p></details>
+<details><summary>¿Titán Gym es un gimnasio real?</summary><p>No. Es una demostración de nuByte, agencia digital de Huánuco. Los precios, los coaches y las opiniones son de ejemplo, y los mensajes llegan a nuByte.</p></details>
+</div>
+</div>
 </section>
 
 </main>
@@ -630,7 +650,7 @@ body{line-height:1.5}
 <div class="wrap">
 <div class="cols">
 <div><h4>Titán Gym</h4>Gimnasio en Huánuco.<br>Entrena fuerte. Vive mejor.</div>
-<div><h4>Explora</h4><a href="#zonas">Zonas</a><br><a href="#planes">Planes</a><br><a href="#horarios">Horarios</a></div>
+<div><h4>Explora</h4><a href="#zonas">Zonas</a><br><a href="#planes">Planes</a><br><a href="#horarios">Horarios</a><br><a href="#preguntas">Preguntas frecuentes</a><br><a href="/privacidad.html">Política de privacidad</a></div>
 <div><h4>Horario</h4>Lun–Sáb: 6 a. m. – 10 p. m.<br>Dom: 8 a. m. – 1 p. m.</div>
 <div><h4>Contacto</h4>Dirección de muestra, Huánuco<br>WhatsApp del gimnasio (demo)</div>
 </div>
@@ -661,12 +681,12 @@ var FILAS=[['acceso','Horario de acceso'],['pesas','Zona de pesas y cardio'],['r
 
 /* ===== HORARIO: clases por día (1 = lunes ... 6 = sábado) ===== */
 var CLASES={
-1:[{h:'7:00 a. m.',c:'Funcional',t:'fn',coach:'Andrea Ríos',min:45,cupos:6},{h:'6:30 p. m.',c:'Spinning',t:'sp',coach:'Jorge Mendoza',min:45,cupos:3}],
-2:[{h:'6:30 p. m.',c:'Baile',t:'bl',coach:'Andrea Ríos',min:50,cupos:8},{h:'8:00 p. m.',c:'Funcional',t:'fn',coach:'Kevin Vargas',min:45,cupos:5}],
-3:[{h:'7:00 a. m.',c:'Funcional',t:'fn',coach:'Andrea Ríos',min:45,cupos:4},{h:'6:30 p. m.',c:'Spinning',t:'sp',coach:'Jorge Mendoza',min:45,cupos:2}],
-4:[{h:'6:30 p. m.',c:'Baile',t:'bl',coach:'Andrea Ríos',min:50,cupos:7},{h:'8:00 p. m.',c:'Funcional',t:'fn',coach:'Kevin Vargas',min:45,cupos:6}],
-5:[{h:'7:00 a. m.',c:'Funcional',t:'fn',coach:'Andrea Ríos',min:45,cupos:5},{h:'6:30 p. m.',c:'Spinning',t:'sp',coach:'Jorge Mendoza',min:45,cupos:4}],
-6:[{h:'9:00 a. m.',c:'Funcional',t:'fn',coach:'Kevin Vargas',min:50,cupos:8},{h:'10:30 a. m.',c:'Spinning',t:'sp',coach:'Jorge Mendoza',min:45,cupos:6}]
+1:[{h:'7:00 a. m.',c:'Funcional',t:'fn',coach:'Andrea Ríos',min:45},{h:'6:30 p. m.',c:'Spinning',t:'sp',coach:'Jorge Mendoza',min:45}],
+2:[{h:'6:30 p. m.',c:'Baile',t:'bl',coach:'Andrea Ríos',min:50},{h:'8:00 p. m.',c:'Funcional',t:'fn',coach:'Kevin Vargas',min:45}],
+3:[{h:'7:00 a. m.',c:'Funcional',t:'fn',coach:'Andrea Ríos',min:45},{h:'6:30 p. m.',c:'Spinning',t:'sp',coach:'Jorge Mendoza',min:45}],
+4:[{h:'6:30 p. m.',c:'Baile',t:'bl',coach:'Andrea Ríos',min:50},{h:'8:00 p. m.',c:'Funcional',t:'fn',coach:'Kevin Vargas',min:45}],
+5:[{h:'7:00 a. m.',c:'Funcional',t:'fn',coach:'Andrea Ríos',min:45},{h:'6:30 p. m.',c:'Spinning',t:'sp',coach:'Jorge Mendoza',min:45}],
+6:[{h:'9:00 a. m.',c:'Funcional',t:'fn',coach:'Kevin Vargas',min:50},{h:'10:30 a. m.',c:'Spinning',t:'sp',coach:'Jorge Mendoza',min:45}]
 };
 var DIAS=['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'],CORTO=['Dom','Lun','Mar','Mié','Jue','Vie','Sáb'];
 
@@ -677,7 +697,7 @@ function navState(){hd.classList.toggle('fix',scrollY>=bar.offsetHeight);documen
 /* menú de celular */
 var bg=document.getElementById('burger'),mn=document.getElementById('mnav');
 function menu(v){bg.setAttribute('aria-expanded',v);bg.setAttribute('aria-label',v?'Cerrar menú':'Abrir menú');hd.classList.toggle('menu-on',v);document.body.classList.toggle('lock',v);
-if(v){hd.classList.add('fix');mn.hidden=false;requestAnimationFrame(function(){mn.classList.add('on')});setTimeout(function(){mn.querySelector('a').focus()},60)}
+if(v){hd.classList.add('fix');mn.hidden=false;requestAnimationFrame(function(){if(bg.getAttribute('aria-expanded')==='true')mn.classList.add('on')});setTimeout(function(){mn.querySelector('a').focus()},60)}
 else{mn.classList.remove('on');navState();setTimeout(function(){if(!mn.classList.contains('on'))mn.hidden=true},300)}}
 bg.onclick=function(){menu(bg.getAttribute('aria-expanded')!=='true')};
 mn.addEventListener('click',function(e){if(e.target.closest('a'))menu(false)});
@@ -720,7 +740,7 @@ var fClase=document.getElementById('fClase');
 function turnoDe(h){var n=parseInt(h,10),pm=/p\. m\./.test(h);if(pm&&n!==12)n+=12;return n<12?'Mañana':n<18?'Tarde':'Noche'}
 function drawDay(d,focus){dia=d;days.querySelectorAll('button').forEach(function(b){var on=+b.dataset.d===d;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;if(on&&focus)b.focus()});
 sched.setAttribute('aria-labelledby','tab'+d);
-sched.innerHTML=CLASES[d].map(function(c,i){return '<article class="cls"><div class="hr">'+c.h+'<small>'+c.min+' min</small></div><div><h3>'+c.c+' <span class="chip '+c.t+'">'+DIAS[d]+'</span></h3><p>Con <b>'+c.coach+'</b> · <span class="cupo">Quedan '+c.cupos+' cupos</span></p></div><button class="btn btn-l btn-sm" type="button" data-cls="'+d+'-'+i+'">Reservar esta clase</button></article>'}).join('')}
+sched.innerHTML=CLASES[d].map(function(c,i){return '<article class="cls"><div class="hr">'+c.h+'<small>'+c.min+' min</small></div><div><h3>'+c.c+' <span class="chip '+c.t+'">'+DIAS[d]+'</span></h3><p>Con <b>'+c.coach+'</b></p></div><button class="btn btn-l btn-sm" type="button" data-cls="'+d+'-'+i+'">Reservar esta clase</button></article>'}).join('')}
 days.addEventListener('click',function(e){var b=e.target.closest('button');if(b)drawDay(+b.dataset.d)});
 days.addEventListener('keydown',function(e){if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;e.preventDefault();var n=dia+(e.key==='ArrowRight'?1:-1);if(n<1)n=6;if(n>6)n=1;drawDay(n,true)});
 sched.addEventListener('click',function(e){var b=e.target.closest('[data-cls]');if(!b)return;var p=b.dataset.cls.split('-'),c=CLASES[p[0]][p[1]];
@@ -743,22 +763,26 @@ function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/1400,1),v=Math.round(to*(1-Ma
 requestAnimationFrame(step)})},{threshold:.5});
 document.querySelectorAll('.cnt').forEach(function(el){co.observe(el)});
 
-/* cuenta regresiva hasta fin de enero */
-function tick(){var now=lima(),y=now.getMonth()===0?now.getFullYear():now.getFullYear()+(now.getMonth()>0?1:0),end=new Date(y,1,1),ms=Math.max(end-now,0);
-document.getElementById('td').textContent=Math.floor(ms/864e5);document.getElementById('th').textContent=Math.floor(ms/36e5)%24;document.getElementById('tm').textContent=Math.floor(ms/6e4)%60}
-tick();setInterval(tick,30000);
 
+/* abre WhatsApp una sola vez aunque toquen dos veces; si la app bloquea ventanas nuevas, lo abre en la misma */
+var waFin=0;
+function abreWA(msg){if(Date.now()<waFin)return;waFin=Date.now()+2500;
+var u='https://wa.me/51900202072?text='+encodeURIComponent(msg),w=window.open(u,'_blank');
+if(w)w.opener=null;else location.href=u}
+/* un nombre con solo espacios no vale */
+form.n.addEventListener('input',function(){this.setCustomValidity('')});
 form.addEventListener('submit',function(e){
 e.preventDefault();
+if(!this.n.value.trim()){this.n.setCustomValidity('Escribe tu nombre');this.n.reportValidity();return}
 var d=new FormData(this);
 var msg='Hola Titán Gym, quiero reservar mi clase gratis.\n'+
-'*Nombre:* '+d.get('n')+(d.get('e')?' ('+d.get('e')+' años)':'')+'\n'+
+'*Nombre:* '+d.get('n').trim()+(d.get('e')?' ('+d.get('e')+' años)':'')+'\n'+
 '*Objetivo:* '+d.get('o')+'\n'+
 '*Plan:* '+d.get('p')+'\n'+
 '*Clase:* '+d.get('c')+'\n'+
 '*Turno:* '+d.get('t').toLowerCase()+
-'\n\n(Mensaje enviado desde la demo de nuByte)';
-window.open('https://wa.me/51900202072?text='+encodeURIComponent(msg),'_blank');
+'\n\nAcepté la política de privacidad.\n(Mensaje enviado desde la demo de nuByte)';
+abreWA(msg);
 });
 </script>
 <script>
